@@ -3,7 +3,7 @@
 frontend engineer in kathmandu.  
 i make data-heavy products feel **quick** and **calm**.
 
-currently building at **[grepsr](https://www.grepsr.com)** — dashboards, wizards, and the occasional hackathon win (our team took first; i got a nod for the ui ✨).
+currently building at **[grepsr](https://www.grepsr.com)** 
 
 ---
 
